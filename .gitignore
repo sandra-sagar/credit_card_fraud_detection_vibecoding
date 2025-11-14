@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Dataset (do not upload raw credit card data)
+data/raw/creditcard.csv
+
+# Cursor configuration
+.cursor/
+
+# Artifacts that may be too large (optional)
+*.h5
+*.ckpt
+
+# Logs
+*.log
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
